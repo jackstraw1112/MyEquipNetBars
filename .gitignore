@@ -1,0 +1,65 @@
+# 忽略文件夹
+bin_kylin_aarch64/
+bin_kylin_x86_64/
+bin_SignalModel/
+bin_win_msvc2015/
+bin_RZSimClient590_New/
+bin_Assess_590/
+backup/
+bin_590/
+doc/
+compile/
+Debug/
+Release/
+debug/
+release/
+cmake-build-release/
+cmake-build-debug/
+cmake-build-relwithdebinfo/
+GeneratedFiles/
+.vs/
+.idea/
+.svn/
+x64/
+res/
+theme/
+bin/
+NotUse/
+bin_RZSimClient590*/
+Resources/
+Images/
+resources/
+#忽略无后缀文件
+*.
+
+# 忽略文件类型
+*.dll
+*.ilk
+
+*.pdb
+*.lib
+*.exp
+
+#qt编译生产文件
+*.stash
+*.user
+*.pro.user
+*.Debug
+*.Release
+
+*.opensdf
+*.sdf
+*.opendb
+*.db
+*.orig
+*.sdf
+*.xml 
+*.xlsx 
+*.pdf 
+ui_ *
+moc_ *
+qrc_*
+*.doc 
+*.docx
+*.c
+* - 副本*
